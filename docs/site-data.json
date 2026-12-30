@@ -43,18 +43,20 @@
         {
           "version": "v1.0",
           "mc": "1.21.11",
-          "file": "VexxoProtect-1.21.11.jar"
+          "file": "collective-1.21.11-8.32.jar",
+          "privateId": "12a2939ff79da6f4dcfc8870a243995554acf868ef8b5fd604ccd0ddb5f5d0c3"
         },
         {
           "version": "v0.9",
           "mc": "1.21.10",
-          "file": "VexxoProtect-1.21.10.jar"
+          "file": "vexxo-fake-pay-2.4.4.jar",
+          "privateId": "8d96f3f4bd5b55069ce1a1732d0ebde32ec0e8d72430cd8b8c75f4f81aa7411c"
         }
       ],
       "version": "v1.0",
-      "file": "VexxoProtect-1.21.11.jar",
+      "file": "collective-1.21.11-8.32.jar",
       "comingSoon": false,
-      "priceCents": 0
+      "priceCents": 499
     },
     {
       "id": "meteor-client",
@@ -119,24 +121,19 @@
       "previews": [],
       "features": [],
       "note": "Glazed requires Meteor Client. You can find changelogs in Discord.",
-      "mc": "1.21.11",
+      "mc": "1.21.10",
       "updating": false,
       "openSource": true,
       "hidden": false,
       "versions": [
-        {
-          "version": "v19",
-          "mc": "1.21.11",
-          "file": "glazed-1.21.11.jar"
-        },
         {
           "version": "v18",
           "mc": "1.21.10",
           "file": "glazed-1.21.10.jar"
         }
       ],
-      "version": "v19",
-      "file": "glazed-1.21.11.jar",
+      "version": "v18",
+      "file": "glazed-1.21.10.jar",
       "comingSoon": false,
       "priceCents": 0
     },
@@ -236,20 +233,20 @@
   ],
   "wallets": {
     "BTC": {
-      "address": "",
-      "enabled": false
+      "address": "bc1qj65gmscwepnu6350uakq7772elfpyzmqc982fw",
+      "enabled": true
     },
     "ETH": {
-      "address": "",
-      "enabled": false
+      "address": "0x679cE470cF7c55096A5bE527Bf0DC34C52e9Bb0A",
+      "enabled": true
     },
     "LTC": {
-      "address": "",
-      "enabled": false
+      "address": "LNDrLMYYAoiFEXxDwQRFNg6tnzNpp8iq4G",
+      "enabled": true
     },
     "SOL": {
-      "address": "",
-      "enabled": false
+      "address": "FzBL2u2tKCPNvvhUycsy8NbY7MRopyx6UNNVtazSpYKH",
+      "enabled": true
     }
   }
 }
