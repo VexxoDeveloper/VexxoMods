@@ -1,6 +1,7 @@
 // One floating menu keeps the options clear of card edges, even on small screens.
-window.createVersionMenu = function (icon,text,metadata) {
+window.createVersionMenu = function (icon,text,metadata,record) {
   'use strict';
+  record ||= () => {};
   const selection = new Map();
   // The first listed release is used for display. Downloads require an explicit choice.
   const scope = location.protocol==='blob:' ? 'editor' : location.pathname;
@@ -71,6 +72,7 @@ window.createVersionMenu = function (icon,text,metadata) {
     return '<span class="version-info"><strong>'+text(release.mc)+'</strong>'+detail+'</span>';
   }
   function open(mod,toggle,last=false) {
+    record(mod);
     close();
     trigger = toggle;
     toggle.setAttribute('aria-expanded','true');
@@ -98,6 +100,7 @@ window.createVersionMenu = function (icon,text,metadata) {
   }
   function remember(mod,release) {
     selection.set(mod,release);
+    record(mod,release);
     try { localStorage.setItem(storageKey(mod),releaseKey(release)); } catch {}
     const root=document.getElementById(mod.id);
     const toggle=root.querySelector('.version-toggle');

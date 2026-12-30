@@ -122,7 +122,56 @@
     return [...labels];
   }
   const downloadBase = $('meta[name="vexxo-download-base"]')?.content || document.baseURI;
-  const versions = window.createVersionMenu(icon, text, metadata);
+  // Anonymous daily browser counts. The same random event ID is reused on retry.
+  // Nothing here waits on the counter before displaying a card or saving a file.
+  const record = (() => {
+    if (!['https://vexxomods.shop','https://www.vexxomods.shop','https://vexxodeveloper.github.io'].includes(location.origin)
+        || location.protocol!=='https:' || navigator.globalPrivacyControl || navigator.doNotTrack==='1') return () => {};
+    const url='https://vexxo-mods-live.john-jimmy-0328.chatgpt.site/event';
+    const random=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
+    const seen=new Set();
+    let stamp='', visitor='';
+    function dailyVisitor(){
+      const today=new Date().toISOString().slice(0,10);
+      if (today!==stamp) {
+        stamp=today;
+        seen.clear();
+        visitor=random();
+        try {
+          const key='vexxo:daily';
+          const [date,id]=(localStorage.getItem(key)||'').split('/');
+          if(date===today && /^[a-f0-9]{32}$/.test(id)) visitor=id;
+          else localStorage.setItem(key,today+'/'+visitor);
+        } catch { /* In memory only when storage is blocked. */ }
+      }
+      return visitor;
+    }
+    async function post(body){
+      for(let attempt=0;attempt<3;attempt++){
+        try {
+          const response=await fetch(url,{method:'POST',body,credentials:'omit',redirect:'error',
+            referrerPolicy:'no-referrer',keepalive:true,signal:AbortSignal.timeout(12000)});
+          if(response.ok) return true;
+          if(response.status<500 && response.status!==429 && response.status!==422) break;
+        } catch {}
+        if(attempt<2) await new Promise(done=>setTimeout(done,attempt?12000:2000));
+      }
+      return false;
+    }
+    return (mod,release,download=false)=>{
+      try {
+        const payload={visitor:dailyVisitor()};
+        if(mod) payload.id=mod.id;
+        if(release) Object.assign(payload,{mc:release.mc,build:release.version});
+        if(download) payload.download=random();
+        const body=JSON.stringify(payload);
+        if(!download && seen.has(body)) return;
+        if(!download) seen.add(body);
+        post(body).then(ok=>{if(!ok) seen.delete(body);});
+      } catch { /* Analytics must never interfere with the storefront. */ }
+    };
+  })();
+  const versions = window.createVersionMenu(icon, text, metadata, record);
   function metadata(mod) {
     const release = versions.current(mod);
     return '<div class="meta"><img src="./assets/grass.svg" alt="Minecraft" width="16" height="16">'+text(release.mc)+'</div>';
@@ -140,6 +189,7 @@
       icon('down')+'</button></div>';
   }
   function details(mod) {
+    record(mod,versions.selected(mod)||mod.versions[0]);
     const hasMedia=mod.previews?.length;
     modal('<div class="detail-head">'+artwork(mod)+'<div><div class="eyebrow">Mod preview</div><h2 id="dialog-title">'+text(mod.name)+'</h2>'+metadata(mod)+'</div></div>'+
       (hasMedia?'<div class="mod-viewer"></div>':'')+
@@ -170,6 +220,7 @@
   // Read the response before handing it to the browser. A missing JAR or a
   // host's HTML error page must never replace the catalog or become a download.
   async function downloadRelease(mod,release,button) {
+    record(mod,release);
     const panel = button.closest('.release-panel');
     const controls = panel ? panel.querySelectorAll('button') : [button];
     const controller = new AbortController();
@@ -194,6 +245,7 @@
       if (!blob.size) throw new Error('Empty release');
       if (panel && (!sheet.open || !panel.isConnected)) return;
       saveFile(release.file,blob);
+      record(mod,release,true);
       if (panel) sheet.close();
     } catch {
       if (panel) {
@@ -211,6 +263,7 @@
     }
   }
   function chooseDownload(mod,message='') {
+    record(mod);
     const selectedIndex = mod.versions.indexOf(versions.selected(mod));
     const rows = mod.versions.map(release =>
       '<button type="button" class="release-choice" aria-pressed="false">'+
@@ -341,6 +394,8 @@
     };
   }
   async function init() {
+    if (document.visibilityState==='visible') record();
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden) record();});
     try {
       const source = await Vexxo.load();
       const errors = Vexxo.validate(source);
