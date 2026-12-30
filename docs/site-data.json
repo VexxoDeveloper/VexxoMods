@@ -1,7 +1,7 @@
 {
-  "theme": "rose",
+  "theme": "violet",
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "id": "spawner-protect-v1",
     "tag": "New",
     "title": "Spawner Protect",
