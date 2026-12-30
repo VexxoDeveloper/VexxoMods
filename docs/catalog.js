@@ -3,6 +3,7 @@
   const $ = selector => document.querySelector(selector);
   const $$ = selector => [...document.querySelectorAll(selector)];
   const shapes = {
+    purchase:'<path d="M3 5h2l2.2 10h11.5L21 8H6M10 19a1 1 0 1 1-2 0 1 1 0 1 1 2 0M19 19a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/>',
     down:'<path d="m6 9 6 6 6-6"/>',
     check:'<path d="m5 12 4 4L19 6"/>',
     crown:'<path d="M2 6.5 7.8 11 12 3.5 16.2 11 22 6.5 19.5 17h-15L2 6.5ZM5.5 20.5h13"/>',
@@ -192,7 +193,7 @@
   function action(mod) {
     if (Vexxo.comingSoon(mod)) return '<button class="button secondary pending-action" disabled>'+icon('clock')+'Coming soon</button>';
     if (mod.updating) return '<button class="button secondary" disabled>Updating</button>';
-    const download = '<button type="button" data-click-sound class="button primary get">'+icon('download')+'<span class="download-label"></span></button>';
+    const download = '<button type="button" data-click-sound class="button primary get">'+icon(mod.priceCents?'purchase':'download')+'<span class="download-label"></span></button>';
     return '<div class="download-split">'+download+
       '<button type="button" class="version-toggle" aria-controls="version-menu" aria-haspopup="menu" aria-expanded="false" data-hint="Choose version">'+
       icon('down')+'</button></div>';
@@ -230,6 +231,13 @@
   // host's HTML error page must never replace the catalog or become a download.
   async function downloadRelease(mod,release,button) {
     record(mod,release);
+    if(mod.priceCents){
+      const url=new URL('https://vexxo-mods-live.john-jimmy-0328.chatgpt.site/checkout');
+      url.search=new URLSearchParams({id:mod.id,mc:release.mc,build:release.version});
+      location.assign(url.href);
+      return;
+    }
+    if(release.privateId)return chooseDownload(mod,'This release is currently unavailable.');
     const panel = button.closest('.release-panel');
     const controls = panel ? panel.querySelectorAll('button') : [button];
     const controller = new AbortController();
@@ -281,11 +289,11 @@
         '<span class="release-icon" aria-hidden="true">'+icon('check')+'</span></button>');
     modal('<div class="release-panel">'+
       '<div class="release-banner" data-cover="'+VexxoMedia.coverFor(mod)+'">'+artwork(mod)+
-      '<div><div class="eyebrow">Download</div><h2 id="dialog-title">'+text(mod.name)+'</h2></div></div>'+
+      '<div><div class="eyebrow">'+(mod.priceCents?'Purchase':'Download')+'</div><h2 id="dialog-title">'+text(mod.name)+'</h2></div></div>'+
       '<div class="release-body"><div class="release-heading"><h3>Choose a Minecraft version</h3>'+
       '<span>'+icon('layers')+'Fabric</span></div>'+
       '<div class="release-list">'+rows.join('')+'</div>'+
-      '<button type="button" class="button primary release-download" data-click-sound disabled>'+icon('download')+'<span class="download-label"></span></button>'+
+      '<button type="button" class="button primary release-download" data-click-sound disabled>'+icon(mod.priceCents?'purchase':'download')+'<span class="download-label"></span></button>'+
       '<div class="release-message" role="status">'+text(message)+'</div></div></div>',
       '.release-choice:nth-child('+(Math.max(0,selectedIndex)+1)+')');
     tintArtwork(mod);
@@ -353,7 +361,7 @@
       if (card.querySelector('.version-toggle')) versions.attach(mod,card);
       grid.append(card);
       VexxoMotion.mount(card);
-      const type = Vexxo.comingSoon(mod) ? 'soon' : 'free';
+      const type = Vexxo.comingSoon(mod) ? 'soon' : mod.priceCents?'paid':'free';
       const terms = [mod.name,mod.description,mod.mc,...labels,...mod.versions.map(v=>v.mc)].join(' ').toLocaleLowerCase();
       entries.push({card,type,terms});
     }
@@ -416,7 +424,9 @@
         if (href) a.href = href; else a.hidden = true;
       });
       $('[data-filter=soon]').hidden = !data.mods.some(Vexxo.comingSoon);
-      $('[data-filter=free]').hidden = !data.mods.some(m => !Vexxo.comingSoon(m));
+      $('[data-filter=free]').hidden = !data.mods.some(m => !Vexxo.comingSoon(m)&&!m.priceCents);
+      const paidFilter=$('[data-filter=paid]');
+      if(paidFilter)paidFilter.hidden=!data.mods.some(m=>!Vexxo.comingSoon(m)&&m.priceCents);
       announcement(data.announcement);
       buildCards();
       render();

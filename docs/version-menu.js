@@ -35,11 +35,11 @@ window.createVersionMenu = function (icon,text,metadata,record) {
   const current = mod => selected(mod) || mod.versions[0] || mod;
   function updateDownload(mod,button) {
     const release = selected(mod);
-    const label = release ? 'Download '+release.mc : 'Download';
+    const label = mod.priceCents ? 'Buy · $'+(mod.priceCents/100).toFixed(2) : release ? 'Download '+release.mc : 'Download';
     button.querySelector('.download-label').textContent = label;
     button.classList.toggle('has-version',!!release);
     if (button.classList.contains('get')) {
-      button.setAttribute('aria-label',release ? label+' — '+mod.name : 'Choose a Minecraft version to download '+mod.name);
+      button.setAttribute('aria-label',mod.priceCents?label+' — '+mod.name+(release?' for '+release.mc:''):release ? label+' — '+mod.name : 'Choose a Minecraft version to download '+mod.name);
       if (!release) button.setAttribute('aria-haspopup','dialog');
       else button.removeAttribute('aria-haspopup');
     }
