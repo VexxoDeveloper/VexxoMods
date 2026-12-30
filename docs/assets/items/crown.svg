@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="band" x1=".05" x2=".92" y2=".25"><stop stop-color="#ee8115"/><stop offset=".25" stop-color="#fff697"/><stop offset=".48" stop-color="#ffcf37"/><stop offset=".8" stop-color="#f29214"/><stop offset="1" stop-color="#ffeb7b"/></linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1"><stop stop-color="#fffdd0"/><stop offset=".33" stop-color="#ffdf44"/><stop offset="1" stop-color="#ff8714"/></linearGradient>
+    <linearGradient id="gem" x2=".52" y2="1"><stop stop-color="#f0c3ff"/><stop offset=".6" stop-color="#b449ff"/><stop offset="1" stop-color="#5600c9"/></linearGradient>
+    <path id="glint" fill="#fffacd" d="M0-8 1.7-2 7 0 1.7 1.9 0 8-1.8 2-6 0-1.8-2Z"/>
+  </defs>
+  <path d="m12 38 17-15 13 17h20l9-17 18 14-12 33H22Z" fill="#cd5012" stroke="#713414" stroke-width="3"/>
+  <path fill="#711f5c" d="M13 41q36-22 74 0L74 66H24Z"/>
+  <path fill="url(#gold)" stroke="#a14214" stroke-width="3" d="m6 24 25 19L50 9l19 34 25-19-12 50q-31 20-64 0Z"/>
+  <path fill="#fff8aa" d="M8 27 32 47 50 12 34 55Z"/>
+  <path fill="#e0710e" d="m50 13 17 37 24-21-13 29-27 4Z"/>
+  <path fill="#ffca25" d="M51 25 66 56l-15 7Z"/>
+  <path fill="url(#band)" stroke="#ae4212" stroke-width="2" d="M13 60q35 15 74 0l-3 18q-34 19-68 0Z"/>
+  <path stroke="#fff983" stroke-width="3" d="M15 61q37 15 70 0M18 76q32 15 64 0" fill="none"/>
+  <path fill="url(#gem)" stroke="#ffdf60" stroke-width="3" d="M50 41 67 62 50 84 33 62Z"/>
+  <path fill="#f1bfff" d="M50 44 37 62l12 3Z"/><path fill="#6214bb" d="m49 65 14-3-13 18Z"/>
+  <g fill="url(#gold)" stroke="#ffe875" stroke-width="2"><circle cx="7" cy="25" r="5"/><circle cx="93" cy="25" r="5"/><circle cx="50" cy="10" r="6"/></g>
+  <use href="#glint" x="25" y="14"/><use href="#glint" x="72" y="79"/><use href="#glint" x="43" y="56"/>
+</svg>
