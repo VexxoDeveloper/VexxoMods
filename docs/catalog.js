@@ -125,8 +125,15 @@
   // Anonymous daily browser counts. The same random event ID is reused on retry.
   // Nothing here waits on the counter before displaying a card or saving a file.
   const record = (() => {
+    // Staff can check this browser's own delivery status without exposing totals.
+    const check=new URLSearchParams(location.search).get('analytics')==='check';
+    const reportState=state=>{if(check) document.title='Vexxo analytics · '+state;};
+    reportState('Ready');
     if (!['https://vexxomods.shop','https://www.vexxomods.shop','https://vexxodeveloper.github.io'].includes(location.origin)
-        || location.protocol!=='https:' || navigator.globalPrivacyControl || navigator.doNotTrack==='1') return () => {};
+        || location.protocol!=='https:' || navigator.globalPrivacyControl || navigator.doNotTrack==='1') {
+      reportState('Tracking off');
+      return () => {};
+    }
     const url='https://vexxo-mods-live.john-jimmy-0328.chatgpt.site/event';
     const random=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('');
     const seen=new Set();
@@ -151,9 +158,10 @@
         try {
           const response=await fetch(url,{method:'POST',body,credentials:'omit',redirect:'error',
             referrerPolicy:'no-referrer',keepalive:true,signal:AbortSignal.timeout(12000)});
-          if(response.ok) return true;
+          if(response.ok) {reportState('Connected');return true;}
+          reportState('Server returned '+response.status);
           if(response.status<500 && response.status!==429 && response.status!==422) break;
-        } catch {}
+        } catch (error) {reportState('Request failed · '+error.name);}
         if(attempt<2) await new Promise(done=>setTimeout(done,attempt?12000:2000));
       }
       return false;
@@ -167,8 +175,9 @@
         const body=JSON.stringify(payload);
         if(!download && seen.has(body)) return;
         if(!download) seen.add(body);
+        reportState('Connecting');
         post(body).then(ok=>{if(!ok) seen.delete(body);});
-      } catch { /* Analytics must never interfere with the storefront. */ }
+      } catch (error) {reportState('Unavailable · '+error.name);}
     };
   })();
   const versions = window.createVersionMenu(icon, text, metadata, record);
