@@ -1,4 +1,36 @@
 {
+  "design": {
+    "lead": "Fabric mods for",
+    "highlight": "Donut SMP",
+    "neon": "#aa57ff",
+    "glow": 68
+  },
+  "team": [
+    {
+      "name": "likesinix",
+      "role": "Owner / Developer",
+      "badge": "crown",
+      "photo": "assets/team/likesinix.png",
+      "from": "#ffd076",
+      "to": "#ff786d"
+    },
+    {
+      "name": "Crypted",
+      "role": "Developer",
+      "badge": "code",
+      "photo": "assets/team/c-crypted.png",
+      "from": "#6be8e1",
+      "to": "#6697ff"
+    },
+    {
+      "name": "MzG",
+      "role": "Developer",
+      "badge": "code",
+      "photo": "assets/team/mzg.gif",
+      "from": "#b793ff",
+      "to": "#f386cf"
+    }
+  ],
   "theme": "violet",
   "announcement": {
     "enabled": false,
@@ -16,6 +48,13 @@
   },
   "mods": [
     {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
       "id": "spawner-protect",
       "name": "Spawner Protect",
       "icon": "spawner",
@@ -59,6 +98,13 @@
       "priceCents": 499
     },
     {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
       "id": "meteor-client",
       "name": "Meteor Client",
       "icon": "meteor",
@@ -101,6 +147,13 @@
       "priceCents": 0
     },
     {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
       "id": "glazed",
       "name": "Glazed add-on",
       "icon": "glazed",
@@ -138,6 +191,13 @@
       "priceCents": 0
     },
     {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
       "id": "rig-master",
       "name": "Vexxo's Rigmaster",
       "icon": "rig",
@@ -148,7 +208,51 @@
       "cover": "mansion",
       "previews": [
         {
-          "src": "media/db858669ff858d193b2b3c39a631c52c51fbaa48312f02f3a3050433837a63e3.mp4",
+          "src": "media/a7d2748d14af005c93809fe809ec1a2534fb4e690dcead98a28e2662711a4ff8.png",
+          "caption": ""
+        },
+        {
+          "src": "media/43ae161511e29498d09ec9dbaed09b9a4d376bbd5e4008233d60874eb1211ad7.png",
+          "caption": ""
+        },
+        {
+          "src": "media/ce140836430901efb981351ea0014dd36ffe4f9744c9220905504f3b98c86299.png",
+          "caption": ""
+        },
+        {
+          "src": "media/037e940b5998211956dda0959b81acc44f6cd0b669f4b949908e1a939287c56d.png",
+          "caption": ""
+        },
+        {
+          "src": "media/3d75dd62a87391e531cefe42caf6b03d30228ed8fe47afeec47997c47e372a5c.png",
+          "caption": ""
+        },
+        {
+          "src": "media/dd111f31be46da12dace668ec5e221208cc4f0b3d3459584f2924a3a24e5e845.png",
+          "caption": ""
+        },
+        {
+          "src": "media/b36dca0cbf2cf801b834d2c3ef409bf1696089a2bd70f460bc54bad27c9ef1f8.png",
+          "caption": ""
+        },
+        {
+          "src": "media/d871c3512ce076c0ae22f503b73eccd6d528f2aa24e00414b4730ca5ecd0b5b5.png",
+          "caption": ""
+        },
+        {
+          "src": "media/81f3271301a93dd9d7a9175840f2a0361cacad6b99c34ed0e468b9dcb5c61c9b.png",
+          "caption": ""
+        },
+        {
+          "src": "media/c57ad7d6a95b57a64968a55de6940313dd96a52aba0f636bb9cd9e961f6fc049.png",
+          "caption": ""
+        },
+        {
+          "src": "media/314e4260ffb5a7fc937f444142c77ce48f67a826f213fa245470c7ddde34e0ad.png",
+          "caption": ""
+        },
+        {
+          "src": "media/5e0c0254181ae2f08b461143ff51333abb61cced04bd85ac3c3ca5a54a194a45.png",
           "caption": ""
         }
       ],
@@ -176,6 +280,13 @@
       "priceCents": 0
     },
     {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
       "id": "tpa-macro-v2",
       "name": "TPA Macro",
       "icon": "tpa",
@@ -209,6 +320,13 @@
       "priceCents": 0
     },
     {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
       "id": "schematic-builder",
       "name": "Schematic Builder",
       "icon": "schematic",
