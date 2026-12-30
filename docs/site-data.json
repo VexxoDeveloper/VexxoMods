@@ -29,6 +29,14 @@
       "photo": "assets/team/mzg.gif",
       "from": "#b793ff",
       "to": "#f386cf"
+    },
+    {
+      "name": "John 45",
+      "role": "Inspiration Team",
+      "badge": "none",
+      "from": "#763ADD",
+      "to": "#649aff",
+      "photo": "media/2f5fdfc6ea4bddf87b794bc75bf484278ef42c8d3440a0564a92b3f9ee6fa0c4.png"
     }
   ],
   "theme": "violet",
