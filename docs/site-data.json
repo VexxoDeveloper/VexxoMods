@@ -347,6 +347,36 @@
       "file": "",
       "comingSoon": true,
       "priceCents": 0
+    },
+    {
+      "id": "vexxos-multitool",
+      "name": "Vexxo's Multitool",
+      "icon": "cube",
+      "iconImage": "media/72eba63afc4520d6866182d2aef271de3e579072028350f7f5966a22fbc39a35.png",
+      "iconSize": 94,
+      "accent": "179, 74, 255",
+      "featured": false,
+      "tags": [],
+      "description": "Check Donut SMP prices and set hotkeys for cosmetic items.",
+      "cover": "classic",
+      "cardImage": "media/805c2d540d867b82cce7004a18d0202d187d6f0dcdf576a1b7a62c34459dbecb.webp",
+      "focus": 42,
+      "shade": 20,
+      "previews": [],
+      "features": [
+        "Press Right Shift to set hotkeys for elytras, netherite and skeleton spawners.",
+        "Choose a theme, accent color and animated background."
+      ],
+      "note": "Cosmetic items are visible only on your client.",
+      "mc": "1.21.11",
+      "updating": false,
+      "openSource": false,
+      "hidden": false,
+      "versions": [],
+      "version": "",
+      "file": "",
+      "comingSoon": true,
+      "priceCents": 0
     }
   ],
   "wallets": {

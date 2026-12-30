@@ -16,3 +16,4 @@ img[src$="/items/tpa.png"] { image-rendering:pixelated; scale:1.105; translate:-
 @media (hover:hover) {
   .card:hover .item[src$="/items/tpa.png"] { transform:translateY(-3px) }
 }
+img[src$="/media/72eba63afc4520d6866182d2aef271de3e579072028350f7f5966a22fbc39a35.png"]{border-radius:20%;outline:1px solid #dfbaff33;outline-offset:-1px}
