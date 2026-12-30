@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; font-src 'self' data:; connect-src 'self' https://vexxo-mods-live.john-jimmy-0328.chatgpt.site">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action https://vexxo-mods-live.john-jimmy-0328.chatgpt.site; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; font-src 'self' data:; connect-src 'self' https://vexxo-mods-live.john-jimmy-0328.chatgpt.site">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0a11">
 <title>Vexxo Mods · Minecraft mods for Donut SMP</title>
@@ -17,12 +17,12 @@
 <link rel="stylesheet" href="./tags.css">
 <link rel="stylesheet" href="./versions.css">
 <link rel="stylesheet" href="./media.css">
-<link rel="stylesheet" href="./design.css?v=symbols-2">
+<link rel="stylesheet" href="./design.css?v=license-1">
 <script defer src="./site-data.js"></script>
 <script defer src="./media.js"></script>
 <script defer src="./card-motion.js"></script>
 <script defer src="./shared.js"></script>
-<script defer src="./design.js?v=symbols-2"></script>
+<script defer src="./design.js?v=license-1"></script>
 <script defer src="./version-menu.js?v=checkout-1"></script>
 <script defer src="./catalog.js?v=studio-1"></script>
 <script defer src="./feedback.js"></script>
@@ -42,6 +42,7 @@
     </nav>
     <div class="navright">
       <button class="square" id="sound-toggle" aria-label="Download sounds" aria-pressed="true"><i data-icon="volume"></i><i data-icon="mute"></i></button>
+      <button class="button secondary" id="license-open" title="License login" aria-label="License login" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16" cy="8" r="5.5"/><path d="m12 12-9 9m2-2 2 2m1-5 2 2"/></svg><span>License login</span></button>
       <a class="button discord" data-link="discord" target="_blank" rel="noopener noreferrer" aria-label="Join Discord (external)"><i data-icon="discord"></i><span><span class="join">Join </span>Discord</span><i data-icon="external"></i></a>
       <button id="menu" class="square" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><i data-icon="menu"></i></button>
     </div>
@@ -117,6 +118,7 @@
       <details><summary>Where is my mods folder?</summary><p>In the default launcher on Windows, press Windows + R, enter <code>%appdata%\.minecraft</code> and open <code>mods</code>. On macOS, use <code>~/Library/Application Support/minecraft/mods</code>. On Linux, use <code>~/.minecraft/mods</code>. A custom launcher may have a separate folder for each instance.</p></details>
       <details><summary>Which files do I need for the Glazed add-on?</summary><p>Glazed requires Meteor Client. Put both files in the same <code>mods</code> folder alongside Fabric API and use the matching Fabric profile.</p></details>
       <details><summary>How do I choose a version?</summary><p>Click Download, choose your Minecraft version, then press Download again to get the file. Your browser remembers your choice for each mod. Use the arrow beside Download to change it.</p></details>
+      <details><summary>How do I download a purchase again?</summary><p>Use <a href="#license">License login</a> in the browser you paid with. Paste the key from Payment confirmed to download the same release again at no extra cost. If you cleared your cookies, contact support with your order number.</p></details>
     </div>
   </section>
   <section class="wrap team" id="team" aria-labelledby="team-title">
@@ -127,7 +129,7 @@
 <footer><div class="wrap">
   <div class="footrow">
     <a class="brand" href="#home"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
-    <div class="footlinks"><a href="./terms.html">Terms of Service</a><a href="#mods">Mods</a><a href="#install">Installation</a>
+    <div class="footlinks"><a href="#license">License login</a><a href="./terms.html">Terms of Service</a><a href="#mods">Mods</a><a href="#install">Installation</a>
       <a data-link="youtube" target="_blank" rel="noopener noreferrer">YouTube<i data-icon="external"></i></a>
       <a data-link="discord" target="_blank" rel="noopener noreferrer">Discord<i data-icon="external"></i></a>
     </div>
@@ -135,6 +137,18 @@
   <p>Vexxo Mods is an independent project with no affiliation with Mojang, Microsoft or Donut SMP.</p>
   <p class="copyright">© 2026 Vexxo Mods. All rights reserved.</p>
 </div></footer>
+<dialog id="license-dialog" aria-labelledby="license-title">
+  <button type="button" class="square close" aria-label="Close license login"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="license-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16" cy="8" r="5.5"/><path d="m12 12-9 9m2-2 2 2m1-5 2 2"/></svg></div>
+  <h2 id="license-title">License login</h2>
+  <p>Use your purchase key to download your mod again at no extra cost.</p>
+  <form action="https://vexxo-mods-live.john-jimmy-0328.chatgpt.site/pay/sign-in" method="post" autocomplete="off">
+    <label for="license-key">License key</label>
+    <input required autofocus type="password" name="license" id="license-key" placeholder="Paste your license key" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80">
+    <button class="button primary wide" type="submit">Access my download</button>
+  </form>
+  <small>Use the same browser and profile you used at checkout.</small>
+</dialog>
 <dialog id="sheet" aria-labelledby="dialog-title">
   <button class="square close" aria-label="Close dialog" autofocus><i data-icon="close"></i></button>
   <div id="content"></div>
