@@ -151,7 +151,11 @@
       "cover": "mansion",
       "previews": [
         {
-          "src": "media/709af914e0c808a14dd17f13ddbc43d50bf4bb616f8b556cdd9371181f1fcc36.png",
+          "src": "media/d167f4cafc5961af57727054e32ab5bf97408a201dc991437c739d25fff8c318.gif",
+          "caption": ""
+        },
+        {
+          "src": "media/15e3d4d6464b1ed41b14e3795b46fbeda0fc07f2ea4ead85bd749b15c8fec1db.mp4",
           "caption": ""
         }
       ],
