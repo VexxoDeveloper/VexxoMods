@@ -254,6 +254,10 @@
         {
           "src": "media/5e0c0254181ae2f08b461143ff51333abb61cced04bd85ac3c3ca5a54a194a45.png",
           "caption": ""
+        },
+        {
+          "src": "media/5c6c434cb68166fbc8407ebedc6578c0a66ae8c4d5eb62be39e575f1efee4a0e.png",
+          "caption": ""
         }
       ],
       "features": [],
@@ -349,19 +353,21 @@
       "priceCents": 0
     },
     {
+      "iconImage": "media/72eba63afc4520d6866182d2aef271de3e579072028350f7f5966a22fbc39a35.png",
+      "cardImage": "media/805c2d540d867b82cce7004a18d0202d187d6f0dcdf576a1b7a62c34459dbecb.webp",
+      "focus": 42,
+      "shade": 20,
+      "iconSize": 94,
+      "neon": "",
+      "glow": null,
       "id": "vexxos-multitool",
       "name": "Vexxo's Multitool",
       "icon": "cube",
-      "iconImage": "media/72eba63afc4520d6866182d2aef271de3e579072028350f7f5966a22fbc39a35.png",
-      "iconSize": 94,
       "accent": "179, 74, 255",
       "featured": false,
       "tags": [],
       "description": "Check Donut SMP prices and set hotkeys for cosmetic items.",
       "cover": "classic",
-      "cardImage": "media/805c2d540d867b82cce7004a18d0202d187d6f0dcdf576a1b7a62c34459dbecb.webp",
-      "focus": 42,
-      "shade": 20,
       "previews": [],
       "features": [
         "Press Right Shift to set hotkeys for elytras, netherite and skeleton spawners.",
