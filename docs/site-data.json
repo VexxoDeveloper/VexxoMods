@@ -53,7 +53,8 @@
       ],
       "version": "v1.0",
       "file": "VexxoProtect-1.21.11.jar",
-      "comingSoon": false
+      "comingSoon": false,
+      "priceCents": 0
     },
     {
       "id": "meteor-client",
@@ -94,7 +95,8 @@
       ],
       "version": "Build 81",
       "file": "meteor-client-1.21.11.jar",
-      "comingSoon": false
+      "comingSoon": false,
+      "priceCents": 0
     },
     {
       "id": "glazed",
@@ -135,7 +137,8 @@
       ],
       "version": "v19",
       "file": "glazed-1.21.11.jar",
-      "comingSoon": false
+      "comingSoon": false,
+      "priceCents": 0
     },
     {
       "id": "rig-master",
@@ -146,7 +149,12 @@
       "tags": [],
       "description": "Get the latest build of Vexxo's Rigmaster. Find features and setup help in Discord.",
       "cover": "mansion",
-      "previews": [],
+      "previews": [
+        {
+          "src": "media/709af914e0c808a14dd17f13ddbc43d50bf4bb616f8b556cdd9371181f1fcc36.png",
+          "caption": ""
+        }
+      ],
       "features": [],
       "note": "",
       "mc": "1.21.11",
@@ -167,7 +175,8 @@
       ],
       "version": "v3",
       "file": "Rigmaster-1.21.11.jar",
-      "comingSoon": false
+      "comingSoon": false,
+      "priceCents": 0
     },
     {
       "id": "tpa-macro-v2",
@@ -199,7 +208,8 @@
       ],
       "version": "V2",
       "file": "Tpamacro-1.21.11.jar",
-      "comingSoon": false
+      "comingSoon": false,
+      "priceCents": 0
     },
     {
       "id": "schematic-builder",
@@ -220,7 +230,26 @@
       "versions": [],
       "version": "",
       "file": "",
-      "comingSoon": true
+      "comingSoon": true,
+      "priceCents": 0
     }
-  ]
+  ],
+  "wallets": {
+    "BTC": {
+      "address": "",
+      "enabled": false
+    },
+    "ETH": {
+      "address": "",
+      "enabled": false
+    },
+    "LTC": {
+      "address": "",
+      "enabled": false
+    },
+    "SOL": {
+      "address": "",
+      "enabled": false
+    }
+  }
 }
