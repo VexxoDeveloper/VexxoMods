@@ -1,0 +1,178 @@
+/* A single cue explains all of the split download controls. */
+.vault-heading{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;margin-right:auto;min-width:0}
+.vault-heading h2{margin:0}
+.version-hint{color:var(--sub);font-size:.875rem;line-height:1.55;font-weight:500}
+.version-hint strong{color:#ded8ee;font-weight:650}
+.hint-chevron{
+  display:inline-grid;place-items:center;vertical-align:middle;margin:-2px 2px 0;
+  width:21px;height:20px;border-radius:6px;color:white;
+  background:linear-gradient(155deg,var(--color),var(--deep));
+  box-shadow:inset 0 0 0 1px #ffffff3b;
+}
+.hint-chevron .ic{width:16px;height:16px;stroke-width:2.8}
+@media(min-width:1290px){
+  .vault-heading .version-hint{padding-left:17px;border-left:1px solid var(--line)}
+}
+@media(max-width:1289px){
+  .vault-heading{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:680px){
+  .version-hint{font-size:.815rem}
+}
+@media(max-width:600px){
+  .vault-heading{grid-column:span 2;gap:9px}
+  .tools .filters{grid-column:span 2}
+  .tools .filters button{flex:1}
+}
+.download-split{
+  display:flex;flex:1;min-width:0;isolation:isolate;position:relative;border-radius:11px;
+  background:linear-gradient(180deg,#ffffff0d,transparent 60%),linear-gradient(112deg,var(--color),var(--deep));
+  box-shadow:inset 0 1px #ffffff29,inset 0 0 0 1px color-mix(in srgb,var(--bright) 74%,transparent);
+  transition:box-shadow .24s,transform .22s var(--ease);
+}
+.card-foot .download-split .button.get{
+  min-width:0;border:0;border-radius:11px 0 0 11px;padding-inline:8px;
+  background:transparent;box-shadow:none;filter:none;transform:none;
+}
+.download-label{min-width:0;overflow-wrap:anywhere}
+.card-foot .download-split .get.has-version{gap:6px;padding-block:4px;line-height:1.15}
+@container(max-width:335px){
+  .card-foot .get.has-version .ic.download{display:none}
+}
+@container(max-width:264px){
+  .card-foot .download-split .button.get.has-version{font-size:.84rem}
+}
+.card-foot .download-split .get:hover{background:#ffffff0f}
+.card-foot .download-split .get:active{background:#16002e26}
+.version-toggle{
+  position:relative;display:grid;place-items:center;flex:none;width:47px;min-height:45px;
+  color:white;border-radius:0 11px 11px 0;background:#ffffff0c;
+}
+.version-toggle::before{
+  content:"";position:absolute;left:0;top:10px;bottom:10px;width:1px;background:#ffffff61;
+}
+.version-toggle .ic{width:21px;height:21px;stroke-width:2.7;transition:transform .24s var(--ease)}
+.version-toggle:is(:hover,:focus-visible,[aria-expanded=true]){background:#ffffff27}
+.version-toggle:active{background:#ffffff38}
+.version-toggle[aria-expanded=true] .ic{transform:rotate(180deg)}
+.download-split :is(.version-toggle,.get):focus-visible{outline:2px solid white;outline-offset:-3px}
+.version-toggle::after{
+  content:attr(data-hint);position:absolute;pointer-events:none;bottom:calc(100% + 8px);right:0;
+  color:#faf9ff;background:#242034;border:1px solid var(--rim);border-radius:8px;box-shadow:0 5px 15px #07051170;
+  padding:6px 10px;white-space:nowrap;font-size:.81rem;font-weight:620;line-height:1.4;
+  visibility:hidden;opacity:0;transform:translateY(3px);transition:opacity .14s,transform .14s var(--ease);
+}
+.version-toggle:focus-visible[aria-expanded=false]::after{visibility:visible;opacity:1;transform:none}
+@media(hover:hover){
+  .version-toggle:hover[aria-expanded=false]::after{visibility:visible;opacity:1;transform:none;transition-delay:.18s}
+}
+#version-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#version-menu{position:fixed;z-index:120;padding:6px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--rim) transparent;border-radius:16px;border:1px solid var(--rim);background:linear-gradient(160deg,#211e32,#15131f 70%);box-shadow:0 16px 45px #020109aa,0 4px 14px #04020b66,inset 0 1px #ffffff0c}
+.version-heading,.version-option{display:flex;align-items:center;gap:9px}
+.version-heading{padding:7px 9px 10px;font:600 .8rem/1.3 var(--head);color:#dcd6ef}
+.version-heading .ic,.version-option .ic{color:var(--accent);width:17px;height:17px}
+.version-option{position:relative;width:100%;min-height:44px;text-align:left;padding:8px 9px;border-radius:10px;border:1px solid transparent;transition:background .16s,border-color .16s}
+.version-option[aria-checked=true]{background:var(--tint);border-color:var(--rim)}
+.version-option .ic{stroke-width:2.6}
+.version-option[aria-checked=false] .ic{visibility:hidden}
+.version-option:hover,.version-option:focus-visible{background:color-mix(in srgb,var(--color) 22%,#262136)}
+.version-option:focus-visible{outline:1px solid var(--accent);outline-offset:-2px}
+.version-info{flex:1;min-width:0;display:grid;gap:3px;overflow-wrap:anywhere}
+.version-info strong{font-size:.95rem;line-height:1.2}
+.version-info small{font-size:.81rem;color:var(--sub);line-height:1.25;margin:0;text-align:left}
+.meta{overflow-wrap:anywhere}
+
+/* Select one release before confirming the download. */
+#sheet:has(.release-panel){
+  width:min(470px,calc(100vw - 28px));padding:0;border-radius:21px;
+  border-color:#ffffff26;background:#14121f;box-shadow:0 26px 90px #02010bb3,0 0 0 1px #0d091c;
+  scrollbar-width:thin;scrollbar-color:var(--rim) transparent;
+}
+#sheet:has(.release-panel) button.close{
+  top:14px;right:14px;width:34px;height:34px;min-height:34px;border-radius:50%;
+  background:#0c091cb8;border:1px solid #ffffff2b;backdrop-filter:blur(10px);
+}
+#sheet:has(.release-panel) button.close:hover{background:#332944;border-color:#ffffff5e}
+#sheet:has(.release-panel) button.close .ic{width:19px;height:19px}
+.release-banner{
+  display:flex;align-items:center;gap:17px;min-height:124px;padding:27px 56px 27px 25px;
+  background:
+    linear-gradient(90deg,#0d0a1bd9,#110e2080 60%,#09061916),
+    linear-gradient(180deg,#0d091c0d 30%,#14121f85 79%,#14121f),
+    var(--card-art,radial-gradient(ellipse at 65% 0%,var(--rim),#14121f 85%)) var(--focus,center)/cover;
+  text-shadow:0 2px 8px #060414;
+}
+.release-banner .artifact{width:65px;height:65px}
+.release-banner .eyebrow{display:flex;margin:0 0 5px;max-width:none;font:600 .85rem/1.4 var(--head);color:var(--accent)}
+.release-banner h2{padding:0;letter-spacing:-.045em;font-size:1.66rem}
+.release-body{padding:12px 22px 23px}
+.release-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px;margin:0 2px 14px}
+.release-heading h3{font:600 .94rem/1.45 var(--head);letter-spacing:-.015em}
+.release-heading span{display:inline-flex;align-items:center;gap:5px;color:#c5bfd9;font-size:.84rem;font-weight:550}
+.release-heading .ic{width:16px;height:16px;color:var(--accent)}
+.release-list{display:grid;gap:10px}
+.release-download{display:flex;width:100%;margin-top:18px;min-height:49px}
+.release-download:disabled{opacity:.55;box-shadow:none}
+.release-download:disabled::before{display:none}
+.release-message{margin:14px 2px 0;color:var(--sub);font-size:.9rem;line-height:1.45}
+.release-message:empty{display:none}
+.release-choice[aria-pressed=true]{background:var(--tint);border-color:var(--rim)}
+.release-choice[aria-pressed=false] .release-icon{background:#ffffff0a;box-shadow:inset 0 0 0 1px #ffffff26}
+.release-choice[aria-pressed=false] .release-icon .ic{visibility:hidden}
+.release-download[aria-busy=true],.download-split .get[aria-busy=true]{cursor:progress;opacity:1}
+@media(prefers-reduced-motion:no-preference){
+  [aria-busy=true]:is(.release-download,.get) .download{animation:release-pulse .8s ease-in-out infinite alternate}
+  @keyframes release-pulse{to{opacity:.45;transform:translateY(3px)}}
+}
+.release-choice{
+  display:flex;align-items:center;gap:13px;padding:13px 15px;width:100%;min-width:0;
+  text-align:left;border-radius:14px;border:1px solid #ffffff1c;background:#201d2e;
+  box-shadow:inset 0 1px #ffffff04;
+}
+.release-choice img{flex:none;filter:drop-shadow(0 2px 5px #0005)}
+.release-choice .version-info strong{font:650 1.04rem/1.3 var(--head);letter-spacing:-.02em}
+.release-icon{
+  display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:8px;color:white;
+  background:linear-gradient(140deg,var(--color),var(--deep));box-shadow:inset 0 0 0 1px #ffffff26,inset 0 1px #ffffff2b;
+  transition:box-shadow .2s,filter .2s;
+}
+.release-icon .ic{width:19px;height:19px;stroke-width:2.1}
+.release-choice:is(:hover,:focus-visible){
+  background:color-mix(in srgb,var(--color) 14%,#201d2e);
+  border-color:color-mix(in srgb,var(--bright) 78%,transparent);
+}
+.release-choice:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.release-choice:is(:hover,:focus-visible) .release-icon{
+  filter:brightness(1.12);box-shadow:inset 0 0 0 1px #ffffff38,0 3px 15px color-mix(in srgb,var(--color) 35%,transparent);
+}
+.release-choice:active{transform:scale(.987)}
+@media(max-width:460px){
+  .release-body{padding:9px 15px 16px}
+  .release-banner{min-height:108px;padding:22px 49px 22px 17px;gap:13px}
+  .release-banner .artifact{width:51px;height:51px}
+  .release-banner h2{font-size:1.37rem}
+  .release-heading h3{font-size:.86rem}
+  .release-heading span{font-size:.79rem}
+  .release-choice{gap:10px;padding:12px}
+  .release-icon{width:26px;height:26px}
+  .release-choice img{width:25px;height:25px}
+  .release-download{margin-top:14px}
+}
+@media(max-width:365px){
+  .release-heading{margin-inline:0;gap:5px}
+  .release-heading h3{font-size:.8rem}
+  .release-heading .ic{display:none}
+}
+@container(max-width:287px){
+  .card-foot{gap:7px}
+  .version-toggle{width:44px}
+  .card-foot .download-split .button{font-size:.92rem;gap:6px}
+}
+@media(prefers-reduced-motion:no-preference){
+  :root:not([data-still=true]) #version-menu:not([hidden]){animation:menu-in .2s var(--ease)}
+  :root:not([data-still=true]) .meta.version-changed{animation:release-swap .46s var(--ease)}
+  :root:not([data-still=true]) .download-split.version-changed{animation:release-glow .64s var(--ease)}
+}
+@keyframes menu-in{from{opacity:0;transform:scale(.94)}}
+@keyframes release-swap{0%{opacity:0;transform:translateY(6px)}35%{color:var(--accent)}}
+@keyframes release-glow{0%{transform:scale(.98)}24%{transform:scale(1.018);box-shadow:0 0 0 2px var(--accent),0 0 25px var(--rim)}}

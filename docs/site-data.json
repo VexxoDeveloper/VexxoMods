@@ -1,0 +1,201 @@
+{
+  "theme": "violet",
+  "announcement": {
+    "enabled": true,
+    "id": "spawner-protect-v1",
+    "tag": "New",
+    "title": "Spawner Protect",
+    "text": "is out",
+    "more": " — get alerted when players get near your spawners",
+    "linkText": "Get it",
+    "link": "#spawner-protect"
+  },
+  "links": {
+    "discord": "https://discord.gg/nPXXyXWXZS",
+    "youtube": "https://youtu.be/SU9xgJObvtQ"
+  },
+  "mods": [
+    {
+      "id": "spawner-protect",
+      "name": "Spawner Protect",
+      "icon": "spawner",
+      "accent": "91, 184, 235",
+      "featured": true,
+      "description": "Get alerts when players approach your spawners. Monitoring uses paid APIs.",
+      "features": [
+        "Locate your spawners",
+        "Get alerts when players approach"
+      ],
+      "note": "",
+      "mc": "1.21.11",
+      "file": "VexxoProtect-1.21.11.jar",
+      "updating": false,
+      "version": "v1.0",
+      "tags": [
+        {
+          "text": "New",
+          "color": "#ffb477"
+        }
+      ],
+      "versions": [
+        {
+          "version": "v1.0",
+          "mc": "1.21.11",
+          "file": "VexxoProtect-1.21.11.jar"
+        },
+        {
+          "version": "v0.9",
+          "mc": "1.21.10",
+          "file": "VexxoProtect-1.21.10.jar"
+        }
+      ],
+      "cover": "dungeon"
+    },
+    {
+      "id": "meteor-client",
+      "name": "Meteor Client",
+      "icon": "meteor",
+      "accent": "168, 85, 247",
+      "featured": false,
+      "description": "Install Meteor Client first if you want to use the Glazed add-on.",
+      "features": [],
+      "note": "To use Glazed, put both JAR files in your Minecraft mods folder.",
+      "mc": "1.21.11",
+      "file": "meteor-client-1.21.11.jar",
+      "openSource": true,
+      "version": "Build 81",
+      "tags": [
+        {
+          "text": "Open Source",
+          "color": "#63e6bc"
+        },
+        {
+          "text": "Flagship",
+          "color": "#98bcff"
+        }
+      ],
+      "versions": [
+        {
+          "version": "Build 81",
+          "mc": "1.21.11",
+          "file": "meteor-client-1.21.11.jar"
+        },
+        {
+          "version": "Build 80",
+          "mc": "1.21.10",
+          "file": "meteor-client-1.21.10.jar"
+        }
+      ],
+      "cover": "observatory"
+    },
+    {
+      "id": "glazed",
+      "name": "Glazed add-on",
+      "icon": "glazed",
+      "accent": "181, 95, 255",
+      "featured": false,
+      "description": "Glazed is an add-on for Meteor Client. See Discord for setup tips.",
+      "features": [],
+      "note": "Glazed requires Meteor Client. You can find changelogs in Discord.",
+      "mc": "1.21.11",
+      "file": "glazed-1.21.11.jar",
+      "version": "v19",
+      "tags": [
+        {
+          "text": "Add-on",
+          "color": "#c8a5ff"
+        },
+        {
+          "text": "Open Source",
+          "color": "#63e6bc"
+        }
+      ],
+      "openSource": true,
+      "versions": [
+        {
+          "version": "v19",
+          "mc": "1.21.11",
+          "file": "glazed-1.21.11.jar"
+        },
+        {
+          "version": "v18",
+          "mc": "1.21.10",
+          "file": "glazed-1.21.10.jar"
+        }
+      ],
+      "cover": "grotto"
+    },
+    {
+      "id": "rig-master",
+      "name": "Vexxo's Rigmaster",
+      "icon": "rig",
+      "accent": "183, 72, 255",
+      "featured": false,
+      "description": "Get the latest build of Vexxo's Rigmaster. Find features and setup help in Discord.",
+      "features": [],
+      "note": "",
+      "mc": "1.21.11",
+      "file": "Rigmaster-1.21.11.jar",
+      "version": "v3",
+      "tags": [],
+      "versions": [
+        {
+          "version": "v3",
+          "mc": "1.21.11",
+          "file": "Rigmaster-1.21.11.jar"
+        },
+        {
+          "version": "v2",
+          "mc": "1.21.10",
+          "file": "Rigmaster-1.21.10.jar"
+        }
+      ],
+      "cover": "mansion"
+    },
+    {
+      "id": "tpa-macro-v2",
+      "name": "TPA Macro",
+      "icon": "tpa",
+      "accent": "46, 230, 200",
+      "featured": false,
+      "description": "Send teleport requests with a macro. Find setup instructions in Discord.",
+      "features": [],
+      "note": "",
+      "mc": "1.21.11",
+      "file": "Tpamacro-1.21.11.jar",
+      "version": "V2",
+      "tags": [],
+      "versions": [
+        {
+          "version": "V2",
+          "mc": "1.21.11",
+          "file": "Tpamacro-1.21.11.jar"
+        },
+        {
+          "version": "V1",
+          "mc": "1.21.10",
+          "file": "Tpamacro-1.21.10.jar"
+        }
+      ],
+      "cover": "endlands"
+    },
+    {
+      "id": "schematic-builder",
+      "name": "Schematic Builder",
+      "icon": "schematic",
+      "accent": "255, 189, 77",
+      "featured": false,
+      "description": "Use saved schematics as a guide to build structures in Minecraft.",
+      "features": [],
+      "note": "",
+      "mc": "1.21.11",
+      "version": "",
+      "file": "",
+      "updating": false,
+      "comingSoon": true,
+      "tags": [],
+      "versions": [],
+      "cover": "village"
+    }
+  ]
+}

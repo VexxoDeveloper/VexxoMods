@@ -1,0 +1,20 @@
+.mod-tag {
+  display:inline-flex;
+  gap:5px;
+  align-items:center;
+  vertical-align:middle;
+  max-width:100%;
+  min-width:0;
+  padding:4px 9px;
+  border-radius:8px;
+  border:1px solid color-mix(in srgb, currentColor 19%,transparent);
+  background:color-mix(in srgb, currentColor 12%,transparent);
+  font:700 .78rem/1.32 "DM Sans","Segoe UI",sans-serif;
+  letter-spacing:.005em;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  text-align:left;
+}
+.mod-tag svg{display:block;flex:none;width:1.06em;height:1.06em;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#list .mod-tag { display:inline-flex; gap:3px; }
+.mod-tag.ink-outline { text-shadow:0 0 2px #fff8; -webkit-text-stroke:.2px #fffb; }
