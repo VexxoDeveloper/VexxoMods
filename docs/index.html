@@ -22,9 +22,10 @@
 <script defer src="./media.js"></script>
 <script defer src="./card-motion.js"></script>
 <script defer src="./shared.js"></script>
-<script defer src="./design.js?v=license-1"></script>
+<script defer src="./invoice/client.js?v=1"></script>
+<script defer src="./design.js?v=invoice-1"></script>
 <script defer src="./version-menu.js?v=checkout-1"></script>
-<script defer src="./catalog.js?v=close-1"></script>
+<script defer src="./catalog.js?v=invoice-1"></script>
 <script defer src="./feedback.js"></script>
 <script defer src="./motion.js?v=studio-1"></script>
 <script defer src="./realm.js"></script>
@@ -118,7 +119,7 @@
       <details><summary>Where is my mods folder?</summary><p>In the default launcher on Windows, press Windows + R, enter <code>%appdata%\.minecraft</code> and open <code>mods</code>. On macOS, use <code>~/Library/Application Support/minecraft/mods</code>. On Linux, use <code>~/.minecraft/mods</code>. A custom launcher may have a separate folder for each instance.</p></details>
       <details><summary>Which files do I need for the Glazed add-on?</summary><p>Glazed requires Meteor Client. Put both files in the same <code>mods</code> folder alongside Fabric API and use the matching Fabric profile.</p></details>
       <details><summary>How do I choose a version?</summary><p>Click Download, choose your Minecraft version, then press Download again to get the file. Your browser remembers your choice for each mod. Use the arrow beside Download to change it.</p></details>
-      <details><summary>How do I download a purchase again?</summary><p>Use <a href="#license">License login</a> in the browser you paid with. Paste the key from Payment confirmed to download the same release again at no extra cost. If you cleared your cookies, contact support with your order number.</p></details>
+      <details><summary>How do I download a purchase again?</summary><p>Use <a href="#license">License login</a> in the browser you paid with. Paste the key from Payment confirmed to download the same release again at no extra cost. If you cleared your site data, contact support with your order number.</p></details>
     </div>
   </section>
   <section class="wrap team" id="team" aria-labelledby="team-title">
@@ -147,7 +148,7 @@
     <input required autofocus type="password" name="license" id="license-key" placeholder="Paste your license key" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80">
     <button class="button primary wide" type="submit">Access my download</button>
   </form>
-  <small>Use the same browser and profile you used at checkout.</small>
+  <small id="license-feedback" role="status">Use the same browser and profile you used at checkout.</small>
 </dialog>
 <dialog id="sheet" aria-labelledby="dialog-title">
   <button class="square close" aria-label="Close dialog" autofocus><i data-icon="close"></i></button>
