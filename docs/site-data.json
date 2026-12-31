@@ -211,14 +211,14 @@
       "previews": [],
       "features": [],
       "note": "To use Glazed, put both JAR files in your Minecraft mods folder.",
-      "mc": "1.21.10",
+      "mc": "1.21.11",
       "updating": false,
       "openSource": true,
       "hidden": false,
       "versions": [
         {
           "version": "v3.4",
-          "mc": "1.21.10",
+          "mc": "1.21.11",
           "file": "meteor-client-1.21.11-86.jar"
         }
       ],
