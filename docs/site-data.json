@@ -175,14 +175,13 @@
         {
           "version": "v1.0",
           "mc": "1.21.11",
-          "file": "vexxo-spawner-protector-v1.2.jar",
-          "privateId": "5419551efa8bbcc240944e4a53598b46c9b76462023405722e41691eba5c2b0c"
+          "file": "vexxo-spawner-protector-v1.2.jar"
         }
       ],
       "version": "v1.0",
       "file": "vexxo-spawner-protector-v1.2.jar",
       "comingSoon": false,
-      "priceCents": 499
+      "priceCents": 0
     },
     {
       "iconImage": "",
@@ -321,7 +320,7 @@
       "accent": "255, 189, 77",
       "featured": false,
       "tags": [],
-      "description": "Use saved schematics as a guide to build structures in Minecraft.",
+      "description": "Use saved schematics as a guide to build structures in Minecraft automatically.",
       "cover": "village",
       "previews": [],
       "features": [],
@@ -330,11 +329,18 @@
       "updating": false,
       "openSource": false,
       "hidden": false,
-      "versions": [],
-      "version": "",
-      "file": "",
-      "comingSoon": true,
-      "priceCents": 0
+      "versions": [
+        {
+          "version": "v.2.0",
+          "mc": "1.21.11",
+          "file": "schematic-builder-v2.0-1.21.11.jar",
+          "privateId": "d0d223525c7a328fc5ae23d63446b55803434b6811124e754408d8e56c401f3a"
+        }
+      ],
+      "version": "v.2.0",
+      "file": "schematic-builder-v2.0-1.21.11.jar",
+      "comingSoon": false,
+      "priceCents": 499
     },
     {
       "iconImage": "media/72eba63afc4520d6866182d2aef271de3e579072028350f7f5966a22fbc39a35.png",
