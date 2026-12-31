@@ -217,13 +217,13 @@
       "hidden": false,
       "versions": [
         {
-          "version": "Build 57",
+          "version": "v3.4",
           "mc": "1.21.10",
-          "file": "meteor-client-1.21.10-57.jar"
+          "file": "meteor-client-1.21.11-86.jar"
         }
       ],
-      "version": "Build 57",
-      "file": "meteor-client-1.21.10-57.jar",
+      "version": "v3.4",
+      "file": "meteor-client-1.21.11-86.jar",
       "comingSoon": false,
       "priceCents": 0
     },
