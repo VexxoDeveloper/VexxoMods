@@ -24,6 +24,8 @@ button{background:none;border:0;padding:0;cursor:pointer}
 a,button,summary,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button:disabled{opacity:.68;cursor:default}
 :focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+/* Section jumps move focus for keyboard navigation. Keep the ring on controls only. */
+:is(body#home,main>section[id])[tabindex="-1"]:focus{outline:0}
 ::selection{background:var(--deep);color:white}
 a,button{transition:background-color .2s,color .2s,border-color .2s,transform .3s var(--ease),box-shadow .24s,filter .24s}
 p{color:var(--sub)}
