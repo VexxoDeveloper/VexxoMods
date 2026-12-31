@@ -23,9 +23,9 @@
 <script defer src="./card-motion.js?v=perf-1"></script>
 <script defer src="./shared.js"></script>
 <script defer src="./invoice/client.js?v=clean-1"></script>
-<script defer src="./design.js?v=perf-1"></script>
+<script defer src="./design.js?v=nav-2"></script>
 <script defer src="./version-menu.js?v=checkout-1"></script>
-<script defer src="./catalog.js?v=clean-1"></script>
+<script defer src="./catalog.js?v=nav-2"></script>
 <script defer src="./feedback.js"></script>
 <script defer src="./motion.js?v=perf-1"></script>
 <script defer src="./realm.js?v=perf-1"></script>
@@ -34,12 +34,12 @@
 </head>
 <body id="home">
 <div class="realm" aria-hidden="true"></div>
-<a class="skip" href="#mods">Skip to downloads</a>
+<a class="skip" data-section="mods" href="./?go=mods">Skip to downloads</a>
 <header class="mast">
   <div class="wrap navrow">
-    <a class="brand" href="#home" aria-label="Vexxo Mods home"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
+    <a class="brand" data-section="home" href="./" aria-label="Vexxo Mods home"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
     <nav id="nav" aria-label="Main navigation">
-      <a href="#home" aria-current="location">Home</a><a href="#mods">Mods</a><a href="#install">Installation</a><a href="#faq">FAQ</a><a href="#team">Dev Team</a>
+      <a data-section="home" href="./" aria-current="location">Home</a><a data-section="mods" href="./?go=mods">Mods</a><a data-section="install" href="./?go=install">Installation</a><a data-section="faq" href="./?go=faq">FAQ</a><a data-section="team" href="./?go=team">Dev Team</a>
     </nav>
     <div class="navright">
       <button class="square" id="sound-toggle" aria-label="Download sounds" aria-pressed="true"><i data-icon="volume"></i><i data-icon="mute"></i></button>
@@ -61,8 +61,8 @@
         </div>
         <p><span>Fabric mods for <strong>Donut SMP</strong></span></p>
         <div class="actions">
-          <a class="button primary" href="#mods"><i data-icon="tiles"></i>Browse mods</a>
-          <a class="button secondary" href="#install"><i data-icon="book"></i>Install guide</a>
+          <a class="button primary" data-section="mods" href="./?go=mods"><i data-icon="tiles"></i>Browse mods</a>
+          <a class="button secondary" data-section="install" href="./?go=install"><i data-icon="book"></i>Install guide</a>
         </div>
       </div>
     </div>
@@ -119,7 +119,7 @@
       <details><summary>Where is my mods folder?</summary><p>In the default launcher on Windows, press Windows + R, enter <code>%appdata%\.minecraft</code> and open <code>mods</code>. On macOS, use <code>~/Library/Application Support/minecraft/mods</code>. On Linux, use <code>~/.minecraft/mods</code>. A custom launcher may have a separate folder for each instance.</p></details>
       <details><summary>Which files do I need for the Glazed add-on?</summary><p>Glazed requires Meteor Client. Put both files in the same <code>mods</code> folder alongside Fabric API and use the matching Fabric profile.</p></details>
       <details><summary>How do I choose a version?</summary><p>Click Download, choose your Minecraft version, then press Download again to get the file. Your browser remembers your choice for each mod. Use the arrow beside Download to change it.</p></details>
-      <details><summary>How do I download a purchase again?</summary><p>Use <a href="#license">License login</a> in the browser you paid with. Paste the key from Payment confirmed to download the same release again at no extra cost. If you cleared your site data, contact support with your order number.</p></details>
+      <details><summary>How do I download a purchase again?</summary><p>Use <a data-section="license" href="./?go=license">License login</a> in the browser you paid with. Paste the key from Payment confirmed to download the same release again at no extra cost. If you cleared your site data, contact support with your order number.</p></details>
     </div>
   </section>
   <section class="wrap team" id="team" aria-labelledby="team-title">
@@ -129,8 +129,8 @@
 </main>
 <footer><div class="wrap">
   <div class="footrow">
-    <a class="brand" href="#home"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
-    <div class="footlinks"><a href="#license">License login</a><a href="./terms.html">Terms of Service</a><a href="#mods">Mods</a><a href="#install">Installation</a>
+    <a class="brand" data-section="home" href="./"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
+    <div class="footlinks"><a data-section="license" href="./?go=license">License login</a><a href="./terms.html">Terms of Service</a><a data-section="mods" href="./?go=mods">Mods</a><a data-section="install" href="./?go=install">Installation</a>
       <a data-link="youtube" target="_blank" rel="noopener noreferrer">YouTube<i data-icon="external"></i></a>
       <a data-link="discord" target="_blank" rel="noopener noreferrer">Discord<i data-icon="external"></i></a>
     </div>
