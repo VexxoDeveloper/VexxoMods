@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action https://vexxo-mods.vexxo-mods-service.workers.dev; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https: blob: data:; font-src 'self' data:; connect-src 'self' https://vexxo-mods.vexxo-mods-service.workers.dev">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0a11">
+<title>Vexxo Mods · Minecraft mods for Donut SMP</title>
+<meta name="description" content="Browse Vexxo’s Fabric mods for Donut SMP, check Minecraft versions and follow the installation guide.">
+<link rel="icon" href="./assets/mark.svg">
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./brand.css">
+<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./realm.css?v=lines-1">
+<link rel="stylesheet" href="./items.css?v=multitool-2">
+<link rel="stylesheet" href="./team.css">
+<link rel="stylesheet" href="./tags.css">
+<link rel="stylesheet" href="./versions.css">
+<link rel="stylesheet" href="./media.css">
+<link rel="stylesheet" href="./design.css?v=license-1">
+<script defer src="./site-data.js"></script>
+<script defer src="./media.js"></script>
+<script defer src="./card-motion.js?v=perf-1"></script>
+<script defer src="./shared.js"></script>
+<script defer src="./invoice/client.js?v=clean-1"></script>
+<script defer src="./design.js?v=paths-1"></script>
+<script defer src="./version-menu.js?v=checkout-1"></script>
+<script defer src="./catalog.js?v=paths-1"></script>
+<script defer src="./feedback.js"></script>
+<script defer src="./motion.js?v=perf-1"></script>
+<script defer src="./realm.js?v=perf-1"></script>
+<script defer src="./ascii-eye.js?v=perf-1"></script>
+<script defer src="./ascii-logo.js"></script>
+</head>
+<body id="home">
+<div class="realm" aria-hidden="true"></div>
+<a class="skip" data-section="mods" href="./mods">Skip to downloads</a>
+<header class="mast">
+  <div class="wrap navrow">
+    <a class="brand" data-section="home" href="./" aria-label="Vexxo Mods home"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a data-section="home" href="./" aria-current="location">Home</a><a data-section="mods" href="./mods">Mods</a><a data-section="install" href="./install">Installation</a><a data-section="faq" href="./faq">FAQ</a><a data-section="team" href="./team">Dev Team</a>
+    </nav>
+    <div class="navright">
+      <button class="square" id="sound-toggle" aria-label="Download sounds" aria-pressed="true"><i data-icon="volume"></i><i data-icon="mute"></i></button>
+      <button class="button secondary" id="license-open" title="License login" aria-label="License login" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16" cy="8" r="5.5"/><path d="m12 12-9 9m2-2 2 2m1-5 2 2"/></svg><span>License login</span></button>
+      <a class="button discord" data-link="discord" target="_blank" rel="noopener noreferrer" aria-label="Join Discord (external)"><i data-icon="discord"></i><span><span class="join">Join </span>Discord</span><i data-icon="external"></i></a>
+      <button id="menu" class="square" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><i data-icon="menu"></i></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap">
+      <div class="intro">
+        <div class="notice" hidden><button id="news" aria-haspopup="dialog"></button></div>
+        <div class="ascii-art">
+          <canvas id="ascii-eye" width="736" height="336" aria-hidden="true"></canvas>
+          <h1 id="title"><span class="sr">Vexxo Mods</span><canvas id="ascii-logo" width="810" height="88" aria-hidden="true"></canvas></h1>
+          <noscript><strong>Vexxo Mods</strong></noscript>
+        </div>
+        <p><span>Fabric mods for <strong>Donut SMP</strong></span></p>
+        <div class="actions">
+          <a class="button primary" data-section="mods" href="./mods"><i data-icon="tiles"></i>Browse mods</a>
+          <a class="button secondary" data-section="install" href="./install"><i data-icon="book"></i>Install guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div id="sky-dust" aria-hidden="true"></div>
+  <section class="wrap library" id="mods" aria-labelledby="mod-title">
+    <div class="tools">
+      <div class="vault-heading">
+        <h2 id="mod-title"><img src="./assets/library.svg" alt="" width="42" height="42"><span>Mod <span class="vault-accent">Vault</span></span></h2>
+        <p class="version-hint" hidden>Use <span class="hint-chevron" aria-hidden="true"><i data-icon="down"></i></span><span class="sr">the arrow</span> on <strong>Download</strong> to pick a version</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter by access">
+        <button aria-pressed="true" data-filter="all">All mods</button>
+        <button aria-pressed="false" data-filter="free">Downloads</button>
+        <button aria-pressed="false" data-filter="paid" hidden>Paid</button>
+        <button aria-pressed="false" data-filter="soon" hidden>Upcoming</button>
+      </div>
+      <label class="search"><i data-icon="search"></i><input id="search" type="search" autocomplete="off" placeholder="Search mods…" aria-label="Search mods" maxlength="120"><kbd>/</kbd></label>
+    </div>
+    <p id="matches" role="status" class="sr"></p>
+    <div id="cards" aria-busy="true"></div>
+    <p id="loading" role="status">Loading mods…</p>
+    <noscript>Enable JavaScript to load the mod catalog and download links.</noscript>
+    <div id="empty" hidden><h3>No matching mods</h3><p>Try a different name or filter.</p><button class="button secondary" id="reset">Clear filters</button></div>
+  </section>
+  <section class="wrap guide" id="install" aria-labelledby="install-title">
+    <h2 id="install-title">Installation guide</h2>
+    <p>Use Minecraft Java Edition and match the version on your mod card.</p>
+    <div class="steps">
+      <article>
+        <div class="step-mark"><i data-icon="layers"></i></div>
+        <h3>Install Fabric</h3>
+        <p>Run the <a class="out" href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener noreferrer">Fabric installer<i data-icon="external"></i></a> for your Minecraft version. Then get the matching <a class="out" href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener noreferrer">Fabric API<i data-icon="external"></i></a> file.</p>
+      </article>
+      <article>
+        <div class="step-mark"><i data-icon="folder"></i></div>
+        <h3>Add the files</h3>
+        <p>Put Fabric API and your mod’s <code>.jar</code> file in the <code>mods</code> folder of your active Minecraft instance. Create the folder if it’s missing.</p>
+      </article>
+      <article>
+        <div class="step-mark"><i data-icon="play"></i></div>
+        <h3>Launch the game</h3>
+        <p>Choose the matching Fabric profile in your launcher and press Play. If the game won’t start, check the mod’s requirements.</p>
+      </article>
+    </div>
+  </section>
+  <section class="wrap faq" id="faq" aria-labelledby="faq-title">
+    <div class="support">
+      <h2 id="faq-title">Common questions</h2>
+      <p>Need help with your setup?</p>
+      <a data-link="discord" class="out" target="_blank" rel="noopener noreferrer"><i data-icon="discord"></i>Ask in Discord<i data-icon="external"></i></a>
+    </div>
+    <div class="questions">
+      <details><summary>Where is my mods folder?</summary><p>In the default launcher on Windows, press Windows + R, enter <code>%appdata%\.minecraft</code> and open <code>mods</code>. On macOS, use <code>~/Library/Application Support/minecraft/mods</code>. On Linux, use <code>~/.minecraft/mods</code>. A custom launcher may have a separate folder for each instance.</p></details>
+      <details><summary>Which files do I need for the Glazed add-on?</summary><p>Glazed requires Meteor Client. Put both files in the same <code>mods</code> folder alongside Fabric API and use the matching Fabric profile.</p></details>
+      <details><summary>How do I choose a version?</summary><p>Click Download, choose your Minecraft version, then press Download again to get the file. Your browser remembers your choice for each mod. Use the arrow beside Download to change it.</p></details>
+      <details><summary>How do I download a purchase again?</summary><p>Use <a data-section="license" href="./license">License login</a> in the browser you paid with. Paste the key from Payment confirmed to download the same release again at no extra cost. If you cleared your site data, contact support with your order number.</p></details>
+    </div>
+  </section>
+  <section class="wrap team" id="team" aria-labelledby="team-title">
+    <h2 id="team-title">Dev <span>Team</span></h2>
+    <div class="developers"></div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div class="footrow">
+    <a class="brand" data-section="home" href="./"><span class="emblem" aria-hidden="true"><img src="./assets/mark.svg" alt="" width="40" height="40"></span><span>Vexxo<span>Mods</span></span></a>
+    <div class="footlinks"><a data-section="license" href="./license">License login</a><a href="./terms">Terms of Service</a><a data-section="mods" href="./mods">Mods</a><a data-section="install" href="./install">Installation</a>
+      <a data-link="youtube" target="_blank" rel="noopener noreferrer">YouTube<i data-icon="external"></i></a>
+      <a data-link="discord" target="_blank" rel="noopener noreferrer">Discord<i data-icon="external"></i></a>
+    </div>
+  </div>
+  <p>Vexxo Mods is an independent project with no affiliation with Mojang, Microsoft or Donut SMP.</p>
+  <p class="copyright">© 2026 Vexxo Mods. All rights reserved.</p>
+</div></footer>
+<dialog id="license-dialog" aria-labelledby="license-title">
+  <button type="button" class="square close" aria-label="Close license login"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="license-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16" cy="8" r="5.5"/><path d="m12 12-9 9m2-2 2 2m1-5 2 2"/></svg></div>
+  <h2 id="license-title">License login</h2>
+  <p>Use your purchase key to download your mod again at no extra cost.</p>
+  <form action="https://vexxo-mods.vexxo-mods-service.workers.dev/pay/sign-in" method="post" autocomplete="off">
+    <label for="license-key">License key</label>
+    <input required autofocus type="password" name="license" id="license-key" placeholder="Paste your license key" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80">
+    <button class="button primary wide" type="submit">Access my download</button>
+  </form>
+  <small id="license-feedback" role="status">Use the same browser and profile you used at checkout.</small>
+</dialog>
+<dialog id="sheet" aria-labelledby="dialog-title">
+  <button class="square close" aria-label="Close dialog" autofocus><i data-icon="close"></i></button>
+  <div id="content"></div>
+</dialog>
+</body>
+</html>
