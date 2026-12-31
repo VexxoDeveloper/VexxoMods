@@ -176,7 +176,7 @@
           "version": "v1.0",
           "mc": "1.21.11",
           "file": "vexxo-spawner-protector-v1.2.jar",
-          "privateId": "12a2939ff79da6f4dcfc8870a243995554acf868ef8b5fd604ccd0ddb5f5d0c3"
+          "privateId": "5419551efa8bbcc240944e4a53598b46c9b76462023405722e41691eba5c2b0c"
         }
       ],
       "version": "v1.0",
@@ -212,24 +212,19 @@
       "previews": [],
       "features": [],
       "note": "To use Glazed, put both JAR files in your Minecraft mods folder.",
-      "mc": "1.21.11",
+      "mc": "1.21.10",
       "updating": false,
       "openSource": true,
       "hidden": false,
       "versions": [
-        {
-          "version": "Build 75",
-          "mc": "1.21.11",
-          "file": "meteor-client-1.21.11-75.jar"
-        },
         {
           "version": "Build 57",
           "mc": "1.21.10",
           "file": "meteor-client-1.21.10-57.jar"
         }
       ],
-      "version": "Build 75",
-      "file": "meteor-client-1.21.11-75.jar",
+      "version": "Build 57",
+      "file": "meteor-client-1.21.10-57.jar",
       "comingSoon": false,
       "priceCents": 0
     },
