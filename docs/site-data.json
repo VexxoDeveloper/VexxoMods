@@ -55,155 +55,17 @@
       "iconSize": 100,
       "neon": "",
       "glow": null,
-      "id": "spawner-protect",
-      "name": "Spawner Protect",
-      "icon": "spawner",
-      "accent": "91, 184, 235",
-      "featured": true,
-      "tags": [
-        {
-          "text": "New",
-          "color": "#ffb477"
-        }
-      ],
-      "description": "Get alerts when players approach your spawners. Monitoring uses paid APIs.",
-      "cover": "dungeon",
-      "previews": [],
-      "features": [
-        "Locate your spawners",
-        "Get alerts when players approach"
-      ],
-      "note": "",
-      "mc": "1.21.11",
-      "updating": false,
-      "openSource": false,
-      "hidden": false,
-      "versions": [
-        {
-          "version": "v1.0",
-          "mc": "1.21.11",
-          "file": "collective-1.21.11-8.32.jar",
-          "privateId": "12a2939ff79da6f4dcfc8870a243995554acf868ef8b5fd604ccd0ddb5f5d0c3"
-        },
-        {
-          "version": "v0.9",
-          "mc": "1.21.10",
-          "file": "vexxo-fake-pay-2.4.4.jar",
-          "privateId": "8d96f3f4bd5b55069ce1a1732d0ebde32ec0e8d72430cd8b8c75f4f81aa7411c"
-        }
-      ],
-      "version": "v1.0",
-      "file": "collective-1.21.11-8.32.jar",
-      "comingSoon": false,
-      "priceCents": 499
-    },
-    {
-      "iconImage": "",
-      "cardImage": "",
-      "focus": 50,
-      "shade": 45,
-      "iconSize": 100,
-      "neon": "",
-      "glow": null,
-      "id": "meteor-client",
-      "name": "Meteor Client",
-      "icon": "meteor",
-      "accent": "168, 85, 247",
-      "featured": false,
-      "tags": [
-        {
-          "text": "Open Source",
-          "color": "#63e6bc"
-        },
-        {
-          "text": "Flagship",
-          "color": "#98bcff"
-        }
-      ],
-      "description": "Install Meteor Client first if you want to use the Glazed add-on.",
-      "cover": "observatory",
-      "previews": [],
-      "features": [],
-      "note": "To use Glazed, put both JAR files in your Minecraft mods folder.",
-      "mc": "1.21.11",
-      "updating": false,
-      "openSource": true,
-      "hidden": false,
-      "versions": [
-        {
-          "version": "Build 81",
-          "mc": "1.21.11",
-          "file": "meteor-client-1.21.11.jar"
-        },
-        {
-          "version": "Build 80",
-          "mc": "1.21.10",
-          "file": "meteor-client-1.21.10.jar"
-        }
-      ],
-      "version": "Build 81",
-      "file": "meteor-client-1.21.11.jar",
-      "comingSoon": false,
-      "priceCents": 0
-    },
-    {
-      "iconImage": "",
-      "cardImage": "",
-      "focus": 50,
-      "shade": 45,
-      "iconSize": 100,
-      "neon": "",
-      "glow": null,
-      "id": "glazed",
-      "name": "Glazed add-on",
-      "icon": "glazed",
-      "accent": "181, 95, 255",
-      "featured": false,
-      "tags": [
-        {
-          "text": "Add-on",
-          "color": "#c8a5ff"
-        },
-        {
-          "text": "Open Source",
-          "color": "#63e6bc"
-        }
-      ],
-      "description": "Glazed is an add-on for Meteor Client. See Discord for setup tips.",
-      "cover": "grotto",
-      "previews": [],
-      "features": [],
-      "note": "Glazed requires Meteor Client. You can find changelogs in Discord.",
-      "mc": "1.21.10",
-      "updating": false,
-      "openSource": true,
-      "hidden": false,
-      "versions": [
-        {
-          "version": "v18",
-          "mc": "1.21.10",
-          "file": "glazed-1.21.10.jar"
-        }
-      ],
-      "version": "v18",
-      "file": "glazed-1.21.10.jar",
-      "comingSoon": false,
-      "priceCents": 0
-    },
-    {
-      "iconImage": "",
-      "cardImage": "",
-      "focus": 50,
-      "shade": 45,
-      "iconSize": 100,
-      "neon": "",
-      "glow": null,
       "id": "rig-master",
       "name": "Vexxo's Rigmaster",
       "icon": "rig",
       "accent": "183, 72, 255",
-      "featured": false,
-      "tags": [],
+      "featured": true,
+      "tags": [
+        {
+          "text": "New",
+          "color": "#01fe3a"
+        }
+      ],
       "description": "Get the latest build of Vexxo's Rigmaster. Find features and setup help in Discord.",
       "cover": "mansion",
       "previews": [
@@ -270,16 +132,148 @@
         {
           "version": "v3",
           "mc": "1.21.11",
-          "file": "Rigmaster-1.21.11.jar"
-        },
-        {
-          "version": "v2",
-          "mc": "1.21.10",
-          "file": "Rigmaster-1.21.10.jar"
+          "file": "vexxos-rigmaster-1.21.11.jar"
         }
       ],
       "version": "v3",
-      "file": "Rigmaster-1.21.11.jar",
+      "file": "vexxos-rigmaster-1.21.11.jar",
+      "comingSoon": false,
+      "priceCents": 0
+    },
+    {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
+      "id": "spawner-protect",
+      "name": "Spawner Protect",
+      "icon": "spawner",
+      "accent": "91, 184, 235",
+      "featured": false,
+      "tags": [
+        {
+          "text": "New",
+          "color": "#ffb477"
+        }
+      ],
+      "description": "Get alerts when players approach your spawners. Monitoring uses paid APIs.",
+      "cover": "dungeon",
+      "previews": [],
+      "features": [
+        "Locate your spawners",
+        "Get alerts when players approach"
+      ],
+      "note": "",
+      "mc": "1.21.11",
+      "updating": false,
+      "openSource": false,
+      "hidden": false,
+      "versions": [
+        {
+          "version": "v1.0",
+          "mc": "1.21.11",
+          "file": "vexxo-spawner-protector-v1.2.jar",
+          "privateId": "12a2939ff79da6f4dcfc8870a243995554acf868ef8b5fd604ccd0ddb5f5d0c3"
+        }
+      ],
+      "version": "v1.0",
+      "file": "vexxo-spawner-protector-v1.2.jar",
+      "comingSoon": false,
+      "priceCents": 499
+    },
+    {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
+      "id": "meteor-client",
+      "name": "Meteor Client",
+      "icon": "meteor",
+      "accent": "168, 85, 247",
+      "featured": false,
+      "tags": [
+        {
+          "text": "Open Source",
+          "color": "#63e6bc"
+        },
+        {
+          "text": "Flagship",
+          "color": "#98bcff"
+        }
+      ],
+      "description": "Install Meteor Client first if you want to use the Glazed add-on.",
+      "cover": "observatory",
+      "previews": [],
+      "features": [],
+      "note": "To use Glazed, put both JAR files in your Minecraft mods folder.",
+      "mc": "1.21.11",
+      "updating": false,
+      "openSource": true,
+      "hidden": false,
+      "versions": [
+        {
+          "version": "Build 75",
+          "mc": "1.21.11",
+          "file": "meteor-client-1.21.11-75.jar"
+        },
+        {
+          "version": "Build 57",
+          "mc": "1.21.10",
+          "file": "meteor-client-1.21.10-57.jar"
+        }
+      ],
+      "version": "Build 75",
+      "file": "meteor-client-1.21.11-75.jar",
+      "comingSoon": false,
+      "priceCents": 0
+    },
+    {
+      "iconImage": "",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
+      "id": "glazed",
+      "name": "Glazed add-on",
+      "icon": "glazed",
+      "accent": "181, 95, 255",
+      "featured": false,
+      "tags": [
+        {
+          "text": "Add-on",
+          "color": "#c8a5ff"
+        },
+        {
+          "text": "Open Source",
+          "color": "#63e6bc"
+        }
+      ],
+      "description": "Glazed is an add-on for Meteor Client. See Discord for setup tips.",
+      "cover": "grotto",
+      "previews": [],
+      "features": [],
+      "note": "Glazed requires Meteor Client. You can find changelogs in Discord.",
+      "mc": "1.21.11",
+      "updating": false,
+      "openSource": true,
+      "hidden": false,
+      "versions": [
+        {
+          "version": "v18",
+          "mc": "1.21.11",
+          "file": "glazed-1.21.11-n-19.jar"
+        }
+      ],
+      "version": "v18",
+      "file": "glazed-1.21.11-n-19.jar",
       "comingSoon": false,
       "priceCents": 0
     },
@@ -310,16 +304,11 @@
         {
           "version": "V2",
           "mc": "1.21.11",
-          "file": "Tpamacro-1.21.11.jar"
-        },
-        {
-          "version": "V1",
-          "mc": "1.21.10",
-          "file": "Tpamacro-1.21.10.jar"
+          "file": "tpa-macro-1.21.11.jar"
         }
       ],
       "version": "V2",
-      "file": "Tpamacro-1.21.11.jar",
+      "file": "tpa-macro-1.21.11.jar",
       "comingSoon": false,
       "priceCents": 0
     },
