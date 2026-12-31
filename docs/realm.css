@@ -12,17 +12,15 @@ body { isolation: isolate }
     #070519;
 }
 .realm canvas { display: block; width: 100%; height: 100% }
-body > footer { background: #0a081265 }
-.hero { position: relative; isolation: isolate; overflow: hidden }
-.hero::before {
+.realm::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
-  z-index: -1;
   background: repeating-linear-gradient(to bottom, #c075ff09 0 1px, #0501160d 1px 3px);
-  mask-image: linear-gradient(to top, transparent, black 26%);
 }
+body > footer { background: #0a081265 }
+.hero { position: relative; isolation: isolate; overflow: hidden }
 .hero .wrap { width: 100%; padding: clamp(20px, 2.75vh, 36px) 0 clamp(28px, 4.5vh, 52px) }
 .intro { text-align: center; animation: rise .65s var(--ease) }
 .notice { width: fit-content; max-width: 86%; margin: 0 auto clamp(14px, 2.2vh, 24px) }
