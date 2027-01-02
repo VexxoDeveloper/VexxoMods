@@ -383,6 +383,40 @@
       "file": "Vexxos-Visuals-1.21.11.jar",
       "comingSoon": false,
       "priceCents": 0
+    },
+    {
+      "iconImage": "media/ed4bae6fa9fd1d5661eabc5917c08ddf8a1ba917cf6ebbd03a4474679852f87e.png",
+      "cardImage": "",
+      "focus": 50,
+      "shade": 45,
+      "iconSize": 100,
+      "neon": "",
+      "glow": null,
+      "id": "vexxoopsec",
+      "name": "Vexxo's OpSec",
+      "icon": "cube",
+      "accent": "171, 126, 255",
+      "featured": false,
+      "tags": [],
+      "description": "This tool block any Minecraft servers from detecting you're cheat clients and blocks them from accessing you're files. Secured. ",
+      "features": [],
+      "note": "",
+      "mc": "1.21.11",
+      "cover": "classic",
+      "previews": [],
+      "versions": [
+        {
+          "version": "v.1.0",
+          "mc": "1.21.11",
+          "file": "Vexxos-OpSec-1.21.11.jar"
+        }
+      ],
+      "file": "Vexxos-OpSec-1.21.11.jar",
+      "comingSoon": false,
+      "updating": false,
+      "openSource": false,
+      "hidden": false,
+      "version": "v.1.0"
     }
   ],
   "wallets": {
