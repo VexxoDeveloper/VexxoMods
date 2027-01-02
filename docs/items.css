@@ -1,7 +1,6 @@
 /* Use the supplied logo files as-is. The Meteor art has transparent margins. */
 .artifact,.artifact::before { pointer-events:none }
 img[src$="/items/meteor.png"] { scale:1.29 }
-img[src$="/items/rig.png"] { border-radius:20%; outline:1px solid #dfbaff33; outline-offset:-1px }
 /* Follow the pastry edge and punch out the center on the original 1024px artwork. */
 img[src$="/items/glazed.png"] {
   --donut-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath fill='white' fill-rule='evenodd' d='M228 520C228 370 350 249 502 249C637 249 743 337 774 476C777 492 778 508 778 525C778 677 654 800 503 800C349 800 228 673 228 520Z M393 511C393 455 444 408 499 408C558 408 603 453 603 510C603 566 555 614 501 614C444 614 393 563 393 511Z'/%3E%3C/svg%3E");
@@ -16,4 +15,3 @@ img[src$="/items/tpa.png"] { image-rendering:pixelated; scale:1.105; translate:-
 @media (hover:hover) {
   .card:hover .item[src$="/items/tpa.png"] { transform:translateY(-3px) }
 }
-img[src$="/media/72eba63afc4520d6866182d2aef271de3e579072028350f7f5966a22fbc39a35.png"]{border-radius:28%;outline:1px solid #dfbaff33;outline-offset:-1px}

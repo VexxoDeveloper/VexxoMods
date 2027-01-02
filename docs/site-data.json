@@ -389,7 +389,7 @@
       "cardImage": "",
       "focus": 50,
       "shade": 45,
-      "iconSize": 100,
+      "iconSize": 94,
       "neon": "",
       "glow": null,
       "id": "vexxoopsec",
@@ -402,7 +402,7 @@
       "features": [],
       "note": "",
       "mc": "1.21.11",
-      "cover": "classic",
+      "cover": "watchtower",
       "previews": [],
       "versions": [
         {
@@ -416,7 +416,8 @@
       "updating": false,
       "openSource": false,
       "hidden": false,
-      "version": "v.1.0"
+      "version": "v.1.0",
+      "iconShape": "rounded"
     }
   ],
   "wallets": {

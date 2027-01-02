@@ -8,6 +8,22 @@
 [data-cover="grotto"]{--card-art:url('./assets/backgrounds/grotto.webp');--mote:#f0bcff;--focus:71% 38%}
 [data-cover="mansion"]{--card-art:url('./assets/backgrounds/mansion.webp');--mote:#ffe2a4;--focus:63% 42%;--night:#08072338}
 [data-cover="endlands"]{--card-art:url('./assets/backgrounds/endlands.webp');--mote:#73f5e3;--focus:66% 39%;--night:#04051b17}
+[data-cover="watchtower"]{--card-art:url('./assets/backgrounds/watchtower.webp');--focus:68% 40%;--mote:#79daff}
+[data-cover="redkeep"]{--card-art:url('./assets/backgrounds/redkeep.webp');--focus:68% 40%;--mote:#ff8056}
+[data-cover="icebay"]{--card-art:url('./assets/backgrounds/icebay.webp');--focus:68% 40%;--mote:#9cdcff}
+[data-cover="marsh"]{--card-art:url('./assets/backgrounds/marsh.webp');--focus:68% 40%;--mote:#ffc760}
+[data-cover="library"]{--card-art:url('./assets/backgrounds/library.webp');--focus:68% 40%;--mote:#efb879}
+[data-cover="mesa"]{--card-art:url('./assets/backgrounds/mesa.webp');--focus:68% 40%;--mote:#ff8454}
+[data-cover="reef"]{--card-art:url('./assets/backgrounds/reef.webp');--focus:68% 40%;--mote:#68fdeb}
+[data-cover="bamboo"]{--card-art:url('./assets/backgrounds/bamboo.webp');--focus:68% 40%;--mote:#b5eb87}
+[data-cover="skyport"]{--card-art:url('./assets/backgrounds/skyport.webp');--focus:68% 40%;--mote:#edabff}
+[data-cover="skull"]{--card-art:url('./assets/backgrounds/skull.webp');--focus:68% 40%;--mote:#53edfa}
+[data-cover="floral"]{--card-art:url('./assets/backgrounds/floral.webp');--focus:68% 40%;--mote:#ff93af}
+[data-cover="oasis"]{--card-art:url('./assets/backgrounds/oasis.webp');--focus:68% 40%;--mote:#ffbf72}
+[data-cover="gale"]{--card-art:url('./assets/backgrounds/gale.webp');--focus:68% 40%;--mote:#c7dcff}
+[data-cover="forge"]{--card-art:url('./assets/backgrounds/forge.webp');--focus:68% 40%;--mote:#ffac55}
+[data-cover="sakura"]{--card-art:url('./assets/backgrounds/sakura.webp');--focus:68% 40%;--mote:#ffa1ad}
+[data-cover="falls"]{--card-art:url('./assets/backgrounds/falls.webp');--focus:68% 40%;--mote:#88efc7}
 [data-cover="village"]{--card-art:url('./assets/backgrounds/village.webp');--mote:#ffbc7a;--focus:68% 44%}
 .card[data-cover]:not([data-cover="classic"],.has-motion,.has-scene)::before{
   mask-image:none;
