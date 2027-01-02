@@ -236,7 +236,7 @@
       "neon": "",
       "glow": null,
       "id": "glazed",
-      "name": "Glazed add-on",
+      "name": "Glazed add-on for Meteor Client",
       "icon": "glazed",
       "accent": "181, 95, 255",
       "featured": false,
