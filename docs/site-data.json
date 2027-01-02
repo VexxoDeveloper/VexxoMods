@@ -130,13 +130,13 @@
       "hidden": false,
       "versions": [
         {
-          "version": "v3",
+          "version": "v1.0",
           "mc": "1.21.11",
-          "file": "vexxos-rigmaster-1.21.11.jar"
+          "file": "Vexxos-RigMaster-1.21.11.jar"
         }
       ],
-      "version": "v3",
-      "file": "vexxos-rigmaster-1.21.11.jar",
+      "version": "v1.0",
+      "file": "Vexxos-RigMaster-1.21.11.jar",
       "comingSoon": false,
       "priceCents": 0
     },
@@ -372,10 +372,16 @@
       "updating": false,
       "openSource": false,
       "hidden": false,
-      "versions": [],
-      "version": "",
-      "file": "",
-      "comingSoon": true,
+      "versions": [
+        {
+          "version": "v1.0",
+          "mc": "1.21.11",
+          "file": "Vexxos-Visuals-1.21.11.jar"
+        }
+      ],
+      "version": "v1.0",
+      "file": "Vexxos-Visuals-1.21.11.jar",
+      "comingSoon": false,
       "priceCents": 0
     }
   ],
