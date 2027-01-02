@@ -248,6 +248,10 @@
         {
           "text": "Open Source",
           "color": "#63e6bc"
+        },
+        {
+          "text": "ONLY WORKS WITH METEOR CLIENT",
+          "color": "#ff9500"
         }
       ],
       "description": "Glazed is an add-on for Meteor Client. See Discord for setup tips.",
